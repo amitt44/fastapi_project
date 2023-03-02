@@ -3,6 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from api_route_handler import api_router
 
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Demo API"
 )
